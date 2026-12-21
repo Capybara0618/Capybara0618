@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340">
+<title>Capybara0618 · 黄金椰猪 | Java Backend · Distributed Systems · AI Agents</title>
+<defs>
+<clipPath id="frame"><rect width="1120" height="340" rx="24"/></clipPath>
+<linearGradient id="sky" x2="0.94" y2=".28"><stop stop-color="#11262d"/><stop offset="1" stop-color="#224951"/></linearGradient>
+<linearGradient id="water"><stop stop-color="#216471" stop-opacity="0"/><stop offset=".85" stop-color="#216471"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe3a3"/><stop offset="1" stop-color="#ffa568"/></linearGradient>
+<linearGradient id="fur" x2="0.1" y2="1"><stop stop-color="#dda065"/><stop offset="1" stop-color="#b86a3d"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="100%" height="100%" fill="url(#sky)"/>
+<g transform="translate(0)">
+<circle cx="966" cy="123" r="79" fill="url(#sun)"/>
+<path fill="#ffe8a7" transform="translate(711 63) scale(0.9)" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9Z"/><path fill="#ffe8a7" transform="translate(674 99) scale(0.45)" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9Z"/><path fill="#ffe8a7" transform="translate(775 32) scale(0.45)" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9Z"/><path fill="#ffe8a7" transform="translate(1082 42) scale(0.8)" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9Z"/><path fill="#ffe8a7" transform="translate(1067 115) scale(0.35)" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9Z"/><path fill="#ffe8a7" transform="translate(885 54) scale(0.4)" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9Z"/><path fill="#ffe8a7" transform="translate(637 143) scale(0.5)" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9Z"/>
+<g fill="#88afad" opacity=".65"><rect x="986" y="93" width="134" height="5" rx="3"/><rect x="1035" y="81" width="55" height="4" rx="2"/><rect x="865" y="121" width="67" height="4" rx="2"/></g>
+<path fill="#476867" d="M120 354Q605 279 670 192Q718 146 767 179L823 213L954 143Q1008 120 1053 147L1130 107V359H200Z"/>
+<path fill="#325759" d="M355 355Q655 198 752 210T904 196T1023 178Q1063 175 1128 132V358Z"/>
+<path fill="#163f45" d="M526 354Q754 209 834 228T976 211T1127 179V357Z"/>
+<path fill="url(#water)" d="M0 352Q417 284 625 261Q824 241 1125 248V355Z"/>
+<path d="M540 292h74m-59-8h47m44-13h49m305-12h77m-452 58h142m-83-10h49m258-19h99m-113 33h42" fill="none" stroke="#77c2bb" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<g fill="none" stroke="#bbddd1" stroke-width="4" stroke-linecap="round" opacity=".85">
+<path d="M722 167c-15-20 17-25 3-46M744 148c-10-16 16-25 3-43M983 222c-11-16 15-23 5-39"/>
+</g>
+<ellipse cx="876" cy="274" rx="161" ry="15" fill="#0d3943" opacity=".54"/>
+<g stroke="#502e24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path fill="url(#fur)" d="M807 263Q865 192 939 201Q1001 207 1011 265Q949 283 807 263Z"/>
+<path fill="#af6338" d="M802 137C768 118 789 92 814 124L822 137Z"/>
+<path fill="url(#fur)" d="M761 263Q725 250 738 210Q744 188 772 162Q805 108 866 127Q910 139 920 190L941 268Q847 280 761 263Z"/>
+<path fill="#ae653a" d="M870 139C879 96 925 115 898 155"/>
+<path fill="none" d="M884 137q4-12 11-7"/>
+<path fill="#80503a" stroke-width="3" d="M754 192C725 188 714 209 724 238Q737 271 772 264Q811 257 801 227Q791 201 754 192Z"/>
+<path fill="#412a25" stroke="none" d="M731 202Q743 198 751 205Q760 217 742 222Q726 218 731 202Z"/>
+<path fill="none" stroke-width="4" d="M743 220l1 13q9 9 21 0m-21 0q-6 6-12 3"/>
+<path fill="none" stroke-width="5.5" d="M807 186q12 10 26-1"/>
+<path fill="none" stroke="#864926" stroke-width="3.5" d="M849 227l-5 7m16-5-3 5m96-15 6 6m-3-12 6 6"/>
+<ellipse fill="#e98146" stroke="none" cx="829" cy="208" rx="15" ry="7"/>
+<path fill="#ff9429" stroke-width="4" d="M798 115C776 80 816 69 828 77C859 67 877 103 850 120Q818 114 798 121Z"/>
+<path fill="#598459" stroke-width="4" d="M827 76Q833 56 862 62Q848 84 827 76Z"/>
+<path d="M827 77l-6-10" stroke-width="4"/>
+<path d="M804 94l4-4" stroke="#ffe29f" stroke-width="5"/>
+</g>
+<path d="M682 264h93q65 11 181 3h103l-47 9H734Z" fill="#216471"/>
+<g fill="none" stroke="#77c2bb" stroke-linecap="round" stroke-width="4">
+<path d="M692 264h77m135 4h126m-240 3h25m-83 18h61m181 0h56m-191 19h85m-69-10h18"/>
+</g>
+<g fill="#102f35"><path d="M1128 342h-143q39-22 80-16-43-13-57-39 38 6 66 31-11-40-1-63 15 22 15 52 8-60 43-93z"/>
+<path d="M645 344h-89q-41-12-48-30 28 1 52 17-17-25-12-41 20 13 31 42 3-21 25-38-2 23-14 38 34-13 55 12Z"/></g>
+</g>
+<g transform="translate(61 97)" font-family="Arial, 'Microsoft YaHei', sans-serif" text-anchor="start">
+<text x="0" y="0" fill="#bbd7d2" font-family="Consolas, 'Microsoft YaHei', monospace" font-weight="bold" font-size="20" letter-spacing="2">黄金椰猪 <tspan fill="#ffa15b"> / </tspan> HANGZHOU, CN</text>
+<text x="-3" y="84" fill="#fff2d6" font-weight="bold" font-size="76" letter-spacing="-3.4">Capybara0618<tspan fill="#ffa15b">.</tspan></text>
+<text y="141" fill="#bbd7d2" font-size="25" font-weight="500" textLength="524" lengthAdjust="spacingAndGlyphs">Java Backend<tspan fill="#ffa15b">  ·  </tspan>Distributed Systems<tspan fill="#ffa15b">  ·  </tspan>AI Agents</text>
+</g>
+</g></svg>
